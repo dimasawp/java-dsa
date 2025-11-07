@@ -6,14 +6,14 @@ public class StackExample {
     private int top;
     private int capacity;
 
-    // Constructor
+    // Konstruktor
     public StackExample(int size){
         stack = new int[size];
         capacity = size;
-        top = -1;
+        top = -1; // diset ke -1 sebagai penanda array masih kosong [-1, 0, 1, 2, ..]
     }
 
-    // Add data
+    // Tambah data
     public void push(int data){
         if (isFull()){
             System.out.println("Stack Penuh!");
@@ -22,7 +22,7 @@ public class StackExample {
         stack[++top] = data;
     }
 
-    // Delete data (paling atas)
+    // Hapus data (paling atas)
     public int pop(){
         if (isEmpty()){
             System.out.println("Stack Kosong!");
@@ -40,14 +40,17 @@ public class StackExample {
         return stack[top];
     }
 
+    // Fungsi cek array kosong?
     public boolean isEmpty(){
         return top == -1;
     }
 
+    // Fungsi cek array full?
     public boolean isFull(){
         return top == capacity - 1;
     }
 
+    // Cetak stack
     public void printStack(){
         if (isEmpty()){
             System.out.println("Stack Kosong!");
