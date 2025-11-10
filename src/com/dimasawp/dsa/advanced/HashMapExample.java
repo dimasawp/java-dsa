@@ -28,7 +28,7 @@ public class HashMapExample {
         System.out.println("Setelah Hapus Widi: " + map);
 
         System.out.println("Iterasi Data: ");
-        for (String key : map.keySet()){ // Lakukan loop melalui semua key dan ambil semua value yang sesuai dengan key tsb. map.keySet() akan mengembalikan set berisi semua key di HashMap
+        for (String key : map.keySet()){ // Ambil key dari Loop data (map.keySet() -> mengembalikan set berupa seluruh key). Jadi simplenya ambil key dari set Key tsb.
             System.out.println(key + " -> " + map.get(key));
         }
 
