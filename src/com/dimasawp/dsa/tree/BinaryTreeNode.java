@@ -6,6 +6,8 @@ public class BinaryTreeNode {
 
     public BinaryTreeNode(int data){
         this.data = data;
-        left = right = null;
+        // left = right = null;
+        this.left = null;
+        this.right = null;
     }
 }
