@@ -1,6 +1,9 @@
 package com.dimasawp.dsa.sorting;
 
 public class BubbleSort {
+
+    // BUBBLE SORT
+    // Gelembung paling besar diletakkan di posisi paling kanan, lalu cari gelembung paling besar kedua untuk diletakkan di posisi kedua dari kanan
     public static void bubbleSort(int[] arr){
         int n = arr.length;
         boolean swapped;
@@ -34,7 +37,7 @@ public class BubbleSort {
     }
 
     public static void main(String[] args) {
-        int[] arr = {64, 34, 25, 12, 22, 11, 90};
+        int[] arr = {50, 20, 30, 40, 90, 80, 60, 70, 10};
 
         System.out.println("Sebelum sorting: ");
         printArray(arr);
