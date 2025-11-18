@@ -1,6 +1,8 @@
 package com.dimasawp.dsa.searching;
 
 public class LinearSearch {
+    // LINEAR SEARCH
+    // Tidak perlu array terurut, langsung cek 1 per 1 nilai dalam array. Sangat mudah namun akan lambat bila data terlalu besar.
     public static int linearSearch(int[] arr, int target){
         for (int i = 0; i < arr.length; i++) {
             if (arr[i] == target){
